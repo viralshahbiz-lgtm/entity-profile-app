@@ -2,7 +2,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0000933972,374Water Inc.,SCWO,Nasdaq,Technology,3621,Motors & Generators,Durham,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0000910638,3D SYSTEMS CORP,DDD,NYSE,Technology,7372,Services-Prepackaged Software,Rock Hill,United States,United States,Accelerated filer
 0001650648,"4D Molecular Therapeutics, Inc.",FDMT,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Emeryville,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001946563,"60 DEGREES PHARMACEUTICALS, INC.",SXTP SXTPW,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Washington,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001946563,"60 DEGREES PHARMACEUTICALS, INC.",SXTP SXTPW,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Washington,United States,United States,<br>Emerging growth company
 0001023731,8X8 INC /DE/,EGHT,Nasdaq,Technology,7374,Services-Computer Processing & Data Preparation,Campbell,United States,United States,Accelerated filer
 0001580808,"A10 Networks, Inc.",ATEN,NYSE,Technology,3576,Computer Communications Equipment,San Jose,United States,United States,Large accelerated filer
 0001774857,"Aardvark Therapeutics, Inc.",AARD,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Diego,United States,United States,<br>Emerging growth company
@@ -14,7 +14,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001173313,"ABVC BIOPHARMA, INC.",ABVC,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Fremont,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001070494,ACADIA PHARMACEUTICALS INC,ACAD,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Diego,United States,United States,Large accelerated filer
 0002141406,Accelevation Holdings Corp.,ACCV,Nasdaq,Technology,3620,Electrical Industrial Apparatus,Miamisburg,United States,United States,<br>Emerging growth company
-0000949858,"ACHIEVE LIFE SCIENCES, INC.",QUIT ACHV,Nasdaq,Biotech,2835,In Vitro & In Vivo Diagnostic Substances,Seattle,United States,United States,Non-accelerated filer<br>Smaller reporting company
+0000949858,"ACHIEVE LIFE SCIENCES, INC.",QUIT,Nasdaq,Biotech,2835,In Vitro & In Vivo Diagnostic Substances,Seattle,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0000935036,"ACI WORLDWIDE, INC.",ACIW,Nasdaq,Technology,7372,Services-Prepackaged Software,Elkhorn,United States,United States,Large accelerated filer
 0001557746,"Aclaris Therapeutics, Inc.",ACRS,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Wayne,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0002111542,ACP Holdings Acquisition Corp.,ACGC ACGCU ACGCW,Nasdaq,Technology,7373,Services-Computer Integrated Systems Design,Houston,United States,,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
@@ -32,7 +32,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0000926282,"ADTRAN Holdings, Inc.",ADTN,Nasdaq,Technology,3661,Telephone & Telegraph Apparatus,Huntsville,United States,,Large accelerated filer
 0000927003,ADVANCED ENERGY INDUSTRIES INC,AEIS,Nasdaq,Technology,3679,"Electronic Components, NEC",Denver,United States,United States,Large accelerated filer
 0000002488,ADVANCED MICRO DEVICES INC,AMD,Nasdaq,Technology,3674,Semiconductors & Related Devices,Santa Clara,United States,United States,Large accelerated filer
-0001828805,"Aeluma, Inc.",ALMU,Nasdaq,Technology,3674,Semiconductors & Related Devices,Goleta,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001828805,"Aeluma, Inc.",ALMU,Nasdaq,Technology,3674,Semiconductors & Related Devices,Goleta,United States,United States,<br>Emerging growth company
 0001837607,"AEON Biopharma, Inc.",AEON,NYSE,Biotech,2834,Pharmaceutical Preparations,Aliso Viejo,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0002026353,"Aether Holdings, Inc.",ATHR,Nasdaq,Technology,7372,Services-Prepackaged Software,New York,United States,United States,<br>Emerging growth company
 0000882291,AETHLON MEDICAL INC,AEMD,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Diego,United States,United States,Non-accelerated filer<br>Smaller reporting company
@@ -91,8 +91,8 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001477845,"Annovis Bio, Inc.",ANVS,NYSE,Biotech,2834,Pharmaceutical Preparations,Malvern,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0002130357,"Anthropic, PBC",ANT,Nasdaq,Technology,7372,Services-Prepackaged Software,San Francisco,United States,United States,
 0002085485,APEX Tech Acquisition Inc.,TRAD TRAD-RI TRAD-UN,NYSE,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Houston,United States,Cayman Islands,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
-0001894525,"Apimeds Pharmaceuticals US, Inc.",APUS,NYSE,Biotech,2834,Pharmaceutical Preparations,Matawan,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
-0001745648,"Apnimed, Inc.",APMD,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Cambridge,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001894525,"Apimeds Pharmaceuticals US, Inc.",APUS,NYSE,Biotech,2834,Pharmaceutical Preparations,Matawan,United States,United States,<br>Emerging growth company
+0001745648,"Apnimed, Inc.",APMD,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Cambridge,United States,United States,<br>Emerging growth company
 0001944885,Apollomics Inc.,APLM APLMW,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Covina,United States,Cayman Islands,Non-accelerated filer<br>Emerging growth company
 0001433195,APPFOLIO INC,APPF,Nasdaq,Technology,7372,Services-Prepackaged Software,Santa Barbara,United States,,Large accelerated filer
 0001441683,APPIAN CORP,APPN,Nasdaq,Technology,7372,Services-Prepackaged Software,Mclean,United States,,Large accelerated filer
@@ -122,7 +122,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001477720,"Asana, Inc.",ASAN,NYSE,Technology,7372,Services-Prepackaged Software,San Francisco,United States,United States,Large accelerated filer
 0001350102,"Ascent Solar Technologies, Inc.",ASTI,Nasdaq,Technology,3674,Semiconductors & Related Devices,Thornton,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0002124080,"Aspen Neuroscience, Inc.",ASPE,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Diego,United States,United States,<br>Emerging growth company
-0001847345,"Aspire-Lakewood Holdings, Inc.",ASBP ASBPW,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Estero,United States,Cayman Islands,<br>Emerging growth company
+0001847345,"Aspire-Lakewood Holdings, Inc.",ASBP ASBPW,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Estero,United States,Cayman Islands,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001426800,"ASSEMBLY BIOSCIENCES, INC.",ASMB,Nasdaq,Biotech,2834,Pharmaceutical Preparations,South San Francisco,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001736297,"Astera Labs, Inc.",ALAB,Nasdaq,Technology,3674,Semiconductors & Related Devices,San Jose,United States,United States,Large accelerated filer
 0000884144,ASURE SOFTWARE INC,ASUR,Nasdaq,Technology,7373,Services-Computer Integrated Systems Design,Austin,United States,United States,Accelerated filer
@@ -135,7 +135,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0002093101,"Atrium Therapeutics, Inc.",RNA,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Diego,United States,,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0002058707,"Attovia Therapeutics, Inc.",ATTO,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",San Carlos,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001339970,aTYR PHARMA INC,ATYR,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",San Diego,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001554818,AUDDIA INC.,AUUD,Nasdaq,Technology,7374,Services-Computer Processing & Data Preparation,Boulder,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001554818,AUDDIA INC.,AUUD,Nasdaq,Technology,7374,Services-Computer Processing & Data Preparation,Boulder,United States,United States,<br>Emerging growth company
 0001362190,AUDIOEYE INC,AEYE,Nasdaq,Technology,7372,Services-Prepackaged Software,Tucson,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001501796,"Aura Biosciences, Inc.",AURA,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Boston,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001600620,Aurinia Pharmaceuticals Inc.,AUPH,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Edmonton,Canada,,Large accelerated filer
@@ -187,7 +187,6 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001580149,BIOVIE INC.,BIVI BIVIW,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Carson City,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0000002186,BK Technologies Corp,BKTI,NYSE,Technology,3663,Radio & Tv Broadcasting & Communications Equipment,West Melbourne,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001701541,"Black Diamond Therapeutics, Inc.",BDTX,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Cambridge,United States,,Non-accelerated filer<br>Smaller reporting company
-0002000775,Black Hawk Acquisition Corp,BKHA BKHAR BKHAU,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Danville,United States,,<br>Emerging growth company
 0001280058,BLACKBAUD INC,BLKB,Nasdaq,Technology,7372,Services-Prepackaged Software,Charleston,United States,United States,Large accelerated filer
 0001070235,BLACKBERRY Ltd,BB,NYSE,Technology,7372,Services-Prepackaged Software,Waterloo,Canada,,Large accelerated filer
 0001666134,"BLACKLINE, INC.",BL,Nasdaq,Technology,7372,Services-Prepackaged Software,Woodland Hills,United States,United States,Large accelerated filer
@@ -198,13 +197,13 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001512673,"Block, Inc.",XYZ,NYSE,Technology,7372,Services-Prepackaged Software,Oakland,United States,United States,Large accelerated filer
 0001664703,Bloom Energy Corp,BE,NYSE,Technology,3620,Electrical Industrial Apparatus,San Jose,United States,United States,Large accelerated filer
 0001839970,"BlossomHill Therapeutics, Inc.",BLSM,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Diego,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
-0001852207,Bold Eagle Acquisition Corp.,BEAG BEAGR BEAGU,Nasdaq,Technology,7372,Services-Prepackaged Software,New York,United States,Cayman Islands,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001852207,Bold Eagle Acquisition Corp.,BEAG BEAGR BEAGU,Nasdaq,Technology,7372,Services-Prepackaged Software,New York,United States,Cayman Islands,<br>Emerging growth company
 0001641281,"Bolt Biotherapeutics, Inc.",BOLT,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Redwood City,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0002090646,Boost Run Inc.,BRUN,Nasdaq,Technology,7374,Services-Computer Processing & Data Preparation,Northbrook,United States,United States,<br>Emerging growth company
 0001782303,"Boundless Bio, Inc.",BOLD,Nasdaq,Biotech,2834,Pharmaceutical Preparations,La Jolla,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001372612,BOX INC,BOX,NYSE,Technology,7372,Services-Prepackaged Software,Redwood City,United States,United States,Large accelerated filer
 0001867834,Bragg Gaming Group Inc.,BRAG,Nasdaq,Technology,7377,Services-Computer Rental & Leasing,Toronto,Canada,Canada,<br>Emerging growth company
-0001838163,Brand Engagement Network Inc.,BNAI BNAIW,Nasdaq,Technology,7373,Services-Computer Integrated Systems Design,Wilmington,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001838163,Brand Engagement Network Inc.,BNAI BNAIW,Nasdaq,Technology,7373,Services-Computer Integrated Systems Design,Wilmington,United States,United States,<br>Emerging growth company
 0002131524,"Braveheart Bio, Inc.",BRVE,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Francisco,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001676238,"Braze, Inc.",BRZE,Nasdaq,Technology,7372,Services-Prepackaged Software,New York,United States,United States,Large accelerated filer
 0001610820,BriaCell Therapeutics Corp.,BCTX BCTXL BCTXZ,Nasdaq,Biotech,2834,Pharmaceutical Preparations,West Vancouver,Canada,Canada,Non-accelerated filer<br>Smaller reporting company
@@ -240,7 +239,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001666071,"Cardlytics, Inc.",CDLX,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Atlanta,United States,United States,Accelerated filer<br>Smaller reporting company
 0001582982,"CareCloud, Inc.",CCLD,Nasdaq,Technology,7372,Services-Prepackaged Software,Somerset,United States,United States,Accelerated filer<br>Smaller reporting company
 0001494259,"CarGurus, Inc.",CARG,Nasdaq,Technology,7374,Services-Computer Processing & Data Preparation,Boston,United States,United States,Large accelerated filer
-0001619856,"Caribou Biosciences, Inc.",CRBU,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Berkeley,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001619856,"Caribou Biosciences, Inc.",CRBU,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Berkeley,United States,United States,<br>Emerging growth company
 0001683606,Cars.com Inc.,CARS,NYSE,Technology,7374,Services-Computer Processing & Data Preparation,Chicago,United States,United States,Large accelerated filer
 0001453687,"Cartesian Therapeutics, Inc.",RNAC,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Frederick,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001818201,CCC Intelligent Solutions Holdings Inc.,CCC,Nasdaq,Technology,7372,Services-Prepackaged Software,Chicago,United States,United States,Large accelerated filer
@@ -262,14 +261,14 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001630212,Change Agents Corporation.,CHGA,Nasdaq,Technology,7371,Services-Computer Programming Services,Freehold,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001777393,"ChargePoint Holdings, Inc.",CHPT,NYSE,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Campbell,United States,United States,Accelerated filer
 0001100682,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",CRL,NYSE,Biotech,8731,Services-Commercial Physical & Biological Research,Wilmington,United States,,Large accelerated filer
-0002033770,"CID Holdco, Inc.",DAIC DAICW,Nasdaq,Technology,7373,Services-Computer Integrated Systems Design,Las Vegas,United States,United States,<br>Emerging growth company
+0002033770,"CID Holdco, Inc.",DAIC DAICW,Nasdaq,Technology,7373,Services-Computer Integrated Systems Design,Las Vegas,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0000936395,CIENA CORP,CIEN,NYSE,Technology,3661,Telephone & Telegraph Apparatus,Hanover,United States,United States,Large accelerated filer
 0001862150,Cingulate Inc.,CING CINGW,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Kansas City,United States,United States,<br>Emerging growth company
 0000772406,"CIRRUS LOGIC, INC.",CRUS,Nasdaq,Technology,3674,Semiconductors & Related Devices,Austin,United States,United States,Large accelerated filer
 0000858877,"CISCO SYSTEMS, INC.",CSCO,Nasdaq,Technology,3576,Computer Communications Equipment,San Jose,United States,United States,Large accelerated filer
 0001851484,"CITIUS ONCOLOGY, INC.",CTOR,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Cranford,United States,United States,<br>Emerging growth company
 0001506251,"Citius Pharmaceuticals, Inc.",CTXR,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Cranford,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0002143850,"CITY THERAPEUTICS, INC.",CTY,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Cambridge,United States,United States,<br>Emerging growth company
+0002143850,"CITY THERAPEUTICS, INC.",CTY,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Cambridge,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001856314,"Clear Secure, Inc.",YOU,NYSE,Technology,7372,Services-Prepackaged Software,New York,United States,United States,Large accelerated filer
 0000796505,"Clearfield, Inc.",CLFD,Nasdaq,Technology,3661,Telephone & Telegraph Apparatus,Brooklyn Park,United States,United States,Accelerated filer
 0001892500,Clearmind Medicine Inc.,CMND,Nasdaq,Biotech,2834,Pharmaceutical Preparations,"Vancouver, British Columbia",Canada,Canada,Non-accelerated filer<br>Emerging growth company
@@ -278,6 +277,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001768446,"Climb Bio, Inc.",CLYM,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Wellesley Hills,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001709628,"CLOUDASTRUCTURE, INC.",CSAI,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Palo Alto,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001477333,"Cloudflare, Inc.",NET,NYSE,Technology,7372,Services-Prepackaged Software,San Francisco,United States,United States,Large accelerated filer
+0002094256,"Clywedog Therapeutics Holdings, Inc.",CLYD,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Dover,United States,United States,<br>Emerging growth company
 0001729427,"CNS Pharmaceuticals, Inc.",CNSP,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Houston,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001412486,"Cocrystal Pharma, Inc.",COCP,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Bothell,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001622229,"Cogent Biosciences, Inc.",COGT,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Waltham,United States,United States,Large accelerated filer
@@ -318,7 +318,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0002025942,Curanex Pharmaceuticals Inc,CURX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Jericho,United States,United States,<br>Emerging growth company
 0001108205,CURIS INC,CRIS,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Lexington,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001820875,CXApp Inc.,CXAI CXAIW,Nasdaq,Technology,7372,Services-Prepackaged Software,Palo Alto,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001868419,"Cycurion, Inc.",CYCU CYCUW,Nasdaq,Technology,7371,Services-Computer Programming Services,Mclean,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001868419,"Cycurion, Inc.",CYCU CYCUW,Nasdaq,Technology,7371,Services-Computer Programming Services,Mclean,United States,United States,<br>Emerging growth company
 0001874097,Cyngn Inc.,CYN,Nasdaq,Technology,7371,Services-Computer Programming Services,Mountain View,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001061983,CYTOKINETICS INC,CYTK,Nasdaq,Biotech,2834,Pharmaceutical Preparations,South San Francisco,United States,,Large accelerated filer
 0001501989,"CytomX Therapeutics, Inc.",CTMX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,South San Francisco,United States,United States,Accelerated filer
@@ -380,7 +380,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001632790,"ENERGIZER HOLDINGS, INC.",ENR,NYSE,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Saint Louis,United States,United States,Large accelerated filer
 0001575793,Energous Corp,WATT,Nasdaq,Technology,3663,Radio & Tv Broadcasting & Communications Equipment,San Jose,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0000924168,"ENERGY FOCUS, INC/DE",EFOI,Nasdaq,Technology,3640,Electric Lighting & Wiring Equipment,Solon,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001828536,"Energy Vault Holdings, Inc.",NRGV,NYSE,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Westlake Villiage,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001828536,"Energy Vault Holdings, Inc.",NRGV,NYSE,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Westlake Villiage,United States,United States,<br>Emerging growth company
 0001289308,EnerSys,ENS,NYSE,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Reading,United States,United States,Large accelerated filer
 0001980845,enGene Therapeutics Inc.,ENGN ENGNW,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Saint-Laurent,Canada,Canada,<br>Emerging growth company
 0001672619,"Enliven Therapeutics, Inc.",ELVN,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Burlingame,United States,United States,Non-accelerated filer
@@ -400,7 +400,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001844417,"Estrella Immunopharma, Inc.",ESLA ESLAW,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Emeryville,United States,,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001710340,"Eton Pharmaceuticals, Inc.",ETON,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Deer Park,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001581178,EUPRAXIA PHARMACEUTICALS INC.,EPRX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Vancouver,Canada,Canada,<br>Emerging growth company
-0001983736,Eva Live Inc,GOAI,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Los Angeles,United States,United States,<br>Emerging growth company
+0001983736,Eva Live Inc,GOAI,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Los Angeles,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001853145,EverCommerce Inc.,EVCM,Nasdaq,Technology,7372,Services-Prepackaged Software,Denver,United States,United States,Accelerated filer<br>Emerging growth company
 0001474432,"Everpure, Inc.",P,NYSE,Technology,3572,Computer Storage Devices,Santa Clara,United States,United States,Large accelerated filer
 0001640428,"EverQuote, Inc.",EVER,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Cambridge,United States,United States,Accelerated filer
@@ -417,7 +417,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001476840,"Expensify, Inc.",EXFY,Nasdaq,Technology,7372,Services-Prepackaged Software,San Francisco,United States,United States,Accelerated filer<br>Smaller reporting company
 0001894954,"Expion Energy, Inc.",XPON,Nasdaq,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Redmond,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001078271,EXTREME NETWORKS INC,EXTR,Nasdaq,Technology,3576,Computer Communications Equipment,Morrisville,United States,United States,Large accelerated filer
-0001960355,"Exyn Technologies, Inc.",EXYN EXYNW,Nasdaq,Technology,7372,Services-Prepackaged Software,Philadelphia,United States,United States,<br>Emerging growth company
+0001960355,"Exyn Technologies, Inc.",EXYN EXYNW,Nasdaq,Technology,7372,Services-Prepackaged Software,Philadelphia,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001873951,"Exzeo Group, Inc.",XZO,NYSE,Technology,7372,Services-Prepackaged Software,Tampa,United States,United States,Non-accelerated filer<br>Emerging growth company
 0001048695,"F5, INC.",FFIV,Nasdaq,Technology,3576,Computer Communications Equipment,Seattle,United States,United States,Large accelerated filer
 0002049662,Factorial Energy Inc.,FAC FACWW,Nasdaq,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Billerica,United States,United States,<br>Emerging growth company
@@ -439,7 +439,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001374328,"FITLIFE BRANDS, INC.",FTLF,Nasdaq,Biotech,2833,Medicinal Chemicals & Botanical Products,Omaha,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001288847,"Five9, Inc.",FIVN,Nasdaq,Technology,7374,Services-Computer Processing & Data Preparation,San Ramon,United States,United States,Large accelerated filer
 0000866374,FLEX LTD.,FLEX,Nasdaq,Technology,3672,Printed Circuit Boards,Austin,United States,Singapore,Large accelerated filer
-0001868941,"Fluence Energy, Inc.",FLNC,Nasdaq,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Arlington,United States,,Accelerated filer
+0001868941,"Fluence Energy, Inc.",FLNC,Nasdaq,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Arlington,United States,,Large accelerated filer
 0001635327,Flutter Entertainment plc,FLUT,NYSE,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",New York,United States,Ireland,Large accelerated filer
 0001083743,"Flux Power Holdings, Inc.",FLUX,Nasdaq,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Vista,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001822462,Foghorn Therapeutics Inc.,FHTX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Cambridge,United States,United States,Non-accelerated filer<br>Smaller reporting company
@@ -464,7 +464,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001996810,GE Vernova Inc.,GEV,NYSE,Technology,3600,Electronic & Other Electrical Equipment (No Computer Equip),Cambridge,United States,United States,Large accelerated filer
 0000849399,Gen Digital Inc.,GEN GENVR,Nasdaq,Technology,7372,Services-Prepackaged Software,Tempe,United States,United States,Large accelerated filer
 0000924383,Genasys Inc.,GNSS,Nasdaq,Technology,3651,Household Audio & Video Equipment,San Diego,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001231457,GENELUX Corp,GNLX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Westlake Village,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001231457,GENELUX Corp,GNLX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Westlake Village,United States,United States,<br>Emerging growth company
 0001474735,GENERAC HOLDINGS INC.,GNRC,NYSE,Technology,3621,Motors & Generators,Waukesha,United States,United States,Large accelerated filer
 0000040545,GENERAL ELECTRIC CO,GE,NYSE,Technology,3600,Electronic & Other Electrical Equipment (No Computer Equip),Evendale,United States,United States,Large accelerated filer
 0002100782,"Generate Biomedicines, Inc.",GENB,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Somerville,United States,United States,<br>Emerging growth company
@@ -484,7 +484,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001444192,"Grace Therapeutics, Inc.",GRCE,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Princeton,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0000931148,GRAFTECH INTERNATIONAL LTD,EAF,NYSE,Technology,3620,Electrical Industrial Apparatus,Brooklyn Heights,United States,United States,Accelerated filer
 0001831096,"Great Elm Group, Inc.",GEG GEGGL,Nasdaq,Technology,7372,Services-Prepackaged Software,Palm Beach Gardens,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001907223,Greenland Mines Ltd,GRML GRMLW,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Omaha,United States,,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001907223,Greenland Mines Ltd,GRML GRMLW,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Omaha,United States,,<br>Emerging growth company
 0001799788,"Greenwich LifeSciences, Inc.",GLSI,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Stafford,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001824293,"GRI Bio, Inc.",GRI,Nasdaq,Biotech,2834,Pharmaceutical Preparations,La Jolla,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001743725,"GRID DYNAMICS HOLDINGS, INC.",GDYN,Nasdaq,Technology,7372,Services-Prepackaged Software,San Ramon,United States,United States,Accelerated filer
@@ -546,8 +546,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0002007825,"Infleqtion, Inc.",INFQ INFQ-WT,NYSE,Technology,7374,Services-Computer Processing & Data Preparation,Louisville,United States,United States,Non-accelerated filer<br>Emerging growth company
 0001750149,"Inhibikase Therapeutics, Inc.",IKT,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Wilmington,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0002007919,"Inhibrx Biosciences, Inc.",INBX,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",La Jolla,United States,United States,<br>Emerging growth company
-0001728328,InMed Pharmaceuticals Inc.,MTRI,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Waltham,United States,United States,<br>Emerging growth company
-0001711754,"Inmune Bio, Inc.",INMB,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Boca Raton,United States,United States,Non-accelerated filer<br>Smaller reporting company
+0001711754,Inmune Bio Inc.,INMB,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Boca Raton,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0000903651,INNODATA INC,INOD,Nasdaq,Technology,7374,Services-Computer Processing & Data Preparation,Ridgefield Park,United States,United States,Non-accelerated filer
 0000836690,INNOVATIVE SOLUTIONS & SUPPORT INC,IA,Nasdaq,Technology,7371,Services-Computer Programming Services,Exton,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001080014,"Innoviva, Inc.",INVA,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Burlingame,United States,United States,Large accelerated filer
@@ -570,7 +569,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0000736012,INTRUSION INC,INTZ,Nasdaq,Technology,3576,Computer Communications Equipment,Plano,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0000896878,INTUIT INC.,INTU,Nasdaq,Technology,7372,Services-Prepackaged Software,Mountain View,United States,United States,Large accelerated filer
 0001036044,"INVE Technologies, Inc.",INVE,Nasdaq,Technology,3577,"Computer Peripheral Equipment, NEC",Santa Ana,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001832038,"Invivyd, Inc.",IVVD,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",New Haven,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001832038,"Invivyd, Inc.",IVVD,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",New Haven,United States,United States,<br>Emerging growth company
 0000874015,IONIS PHARMACEUTICALS INC,IONS,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Carlsbad,United States,United States,Large accelerated filer
 0001824920,"IonQ, Inc.",IONQ,NYSE,Technology,7373,Services-Computer Integrated Systems Design,College Park,United States,United States,Large accelerated filer
 0001425205,"IOVANCE BIOTHERAPEUTICS, INC.",IOVA,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",San Carlos,United States,United States,Accelerated filer
@@ -578,7 +577,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001478242,IQVIA HOLDINGS INC.,IQV,NYSE,Biotech,8731,Services-Commercial Physical & Biological Research,Durham,United States,United States,Large accelerated filer
 0001446847,IRONWOOD PHARMACEUTICALS INC,IRWD,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Boston,United States,United States,Accelerated filer<br>Smaller reporting company
 0001662774,IRulya Therapeutics Inc.,IRLA,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",New Haven,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001558569,iSpecimen Inc.,ISPC,Nasdaq,Biotech,8731,Services-Commercial Physical & Biological Research,Woburn,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001558569,iSpecimen Inc.,ISPC,Nasdaq,Biotech,8731,Services-Commercial Physical & Biological Research,Woburn,United States,United States,<br>Emerging growth company
 0001397183,"Iveda Solutions, Inc.",IVDA IVDAW,Nasdaq,Technology,7372,Services-Prepackaged Software,Mesa,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0000898293,JABIL INC,JBL,NYSE,Technology,3672,Printed Circuit Boards,St Petersburg,United States,United States,Large accelerated filer
 0000779152,JACK HENRY & ASSOCIATES INC,JKHY,Nasdaq,Technology,7373,Services-Computer Integrated Systems Design,Monett,United States,United States,Large accelerated filer
@@ -591,12 +590,11 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001867066,Journey Medical Corp,DERM,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Scottsdale,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001679628,"JUPITER NEUROSCIENCES, INC.",JUNS,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Jupiter,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0002096997,"Kailera Therapeutics, Inc.",KLRA,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Waltham,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
-0001962011,"Kairos Pharma, LTD.",KAPA,NYSE,Biotech,2834,Pharmaceutical Preparations,Los Angeles,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001962011,"Kairos Pharma, LTD.",KAPA,NYSE,Biotech,2834,Pharmaceutical Preparations,Los Angeles,United States,United States,<br>Emerging growth company
 0001479419,"KALA BIO, Inc.",KALA,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Arlington,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001754068,"Kalaris Therapeutics, Inc.",KLRS,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Berkeley Heights,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001432133,KALTURA INC,KLTR,Nasdaq,Technology,7372,Services-Prepackaged Software,New York,United States,,Accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0002123613,"Kardigan, Inc.",KARD,Nasdaq,Biotech,2834,Pharmaceutical Preparations,South San Francisco,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
-0001503802,Karyopharm Therapeutics Inc.,KPTI,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Newton,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001664710,"Keros Therapeutics, Inc.",KROS,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Lexington,United States,,Non-accelerated filer<br>Smaller reporting company
 0000719733,KEY TRONIC CORP,KTCC,Nasdaq,Technology,3672,Printed Circuit Boards,Spokane,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001606757,"Kimball Electronics, Inc.",KE,Nasdaq,Technology,3672,Printed Circuit Boards,Jasper,United States,United States,Accelerated filer
@@ -622,7 +620,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001521036,"Lantheus Holdings, Inc.",LNTH,Nasdaq,Biotech,2835,In Vitro & In Vivo Diagnostic Substances,Bedford,United States,United States,Large accelerated filer
 0001114925,LANTRONIX INC,LTRX,Nasdaq,Technology,3576,Computer Communications Equipment,Irvine,United States,United States,Accelerated filer<br>Smaller reporting company
 0001374690,"Larimar Therapeutics, Inc.",LRMR,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Bala Cynwyd,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001807887,LASE Corp.,LASE,Nasdaq,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Orlando,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001807887,LASE Corp.,LASE,Nasdaq,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Orlando,United States,United States,<br>Emerging growth company
 0002056611,"Latigo Biotherapeutics, Inc.",LTGO,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Thousand Oaks,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0000855658,LATTICE SEMICONDUCTOR CORP,LSCC,Nasdaq,Technology,3674,Semiconductors & Related Devices,Hillsboro,United States,United States,Large accelerated filer
 0001691082,LB PHARMACEUTICALS INC,LBRX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,New York,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
@@ -642,7 +640,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0000886163,LIGAND PHARMACEUTICALS INC,LGND,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Palm Beach Gardens,United States,United States,Large accelerated filer
 0000889971,LIGHTPATH TECHNOLOGIES INC,LPTH,Nasdaq,Technology,3674,Semiconductors & Related Devices,Orlando,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001823306,Lightspeed Commerce Inc.,LSPD,NYSE,Technology,7372,Services-Prepackaged Software,Montreal,Canada,Canada,<br>Emerging growth company
-0001971387,"Liminatus Pharma, Inc.",LIMN LIMNW,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Cerritos,United States,United States,<br>Emerging growth company
+0001971387,"Liminatus Pharma, Inc.",LIMN LIMNW,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Cerritos,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0000876343,"Lineage Cell Therapeutics, Inc.",LCTX,NYSE,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Carlsbad,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001535955,Lipocine Inc.,LPCN,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Salt Lake City,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001819576,Liquidia Corp,LQDA,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Morrisville,United States,United States,Non-accelerated filer
@@ -681,6 +679,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001997296,Medicus Pharma Ltd.,MDCX MDCXW,Nasdaq,Biotech,2834,Pharmaceutical Preparations,W. Conshohocken,United States,Canada,<br>Emerging growth company
 0001668397,"Medpace Holdings, Inc.",MEDP,Nasdaq,Biotech,8731,Services-Commercial Physical & Biological Research,Cincinnati,United States,United States,Large accelerated filer
 0001735438,MeiraGTx Holdings plc,MGTX,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",New York,United States,,Non-accelerated filer<br>Smaller reporting company
+0001728328,"Mentari Therapeutics, Inc.",MTRI,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Waltham,United States,United States,<br>Emerging growth company
 0000310158,"Merck & Co., Inc.",MRK,NYSE,Biotech,2834,Pharmaceutical Preparations,Rahway,United States,United States,Large accelerated filer
 0001049521,MERCURY SYSTEMS INC,MRCY,Nasdaq,Technology,3670,Electronic Components & Accessories,Andover,United States,United States,Large accelerated filer
 0001437925,Meridian Holdings Inc./NV,MRDN,Nasdaq,Technology,7372,Services-Prepackaged Software,Las Vegas,United States,United States,Non-accelerated filer<br>Smaller reporting company
@@ -711,7 +710,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001441816,"MongoDB, Inc.",MDB,Nasdaq,Technology,7372,Services-Prepackaged Software,New York,United States,United States,Large accelerated filer
 0001280452,"MONOLITHIC POWER SYSTEMS, INC.",MPWR,Nasdaq,Technology,3674,Semiconductors & Related Devices,West Palm Beach,United States,United States,Large accelerated filer
 0001645469,Monopar Therapeutics,MNPR,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Wilmette,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001826457,"Monte Rosa Therapeutics, Inc.",GLUE,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Boston,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001826457,"Monte Rosa Therapeutics, Inc.",GLUE,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Boston,United States,United States,<br>Emerging growth company
 0000068505,"Motorola Solutions, Inc.",MSI,NYSE,Technology,3663,Radio & Tv Broadcasting & Communications Equipment,Chicago,United States,United States,Large accelerated filer
 0001821175,Motorsport Games Inc.,MSGM,Nasdaq,Technology,7372,Services-Prepackaged Software,Miramar,United States,United States,<br>Emerging growth company
 0001680048,"MUSTANG BIO, INC.",MBIO,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Waltham,United States,United States,Non-accelerated filer<br>Smaller reporting company
@@ -734,7 +733,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001748137,NeoVolta Inc.,NEOV NEOVW,Nasdaq,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Poway,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001625278,"NERDWALLET, INC.",NRDS,Nasdaq,Technology,7374,Services-Computer Processing & Data Preparation,San Mateo,United States,United States,<br>Emerging growth company
 0001751912,NERVGEN PHARMA CORP.,NGEN,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Miami,United States,,<br>Emerging growth company
-0001845437,Net Power Inc.,NPWR NPWR-WT,NYSE,Technology,3620,Electrical Industrial Apparatus,Houston,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001845437,Net Power Inc.,NPWR NPWR-WT,NYSE,Technology,3620,Electrical Industrial Apparatus,Houston,United States,United States,<br>Emerging growth company
 0001002047,"NetApp, Inc.",NTAP,Nasdaq,Technology,3572,Computer Storage Devices,San Jose,United States,United States,Large accelerated filer
 0001122904,"NETGEAR, INC.",NTGR,Nasdaq,Technology,3576,Computer Communications Equipment,San Jose,United States,United States,Large accelerated filer
 0001078075,NETSCOUT SYSTEMS INC,NTCT,Nasdaq,Technology,7373,Services-Computer Integrated Systems Design,Westford,United States,United States,Large accelerated filer
@@ -746,13 +745,13 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001404644,Neurogene Inc.,NGNE,Nasdaq,Biotech,2834,Pharmaceutical Preparations,New York,United States,,Non-accelerated filer<br>Smaller reporting company
 0001699963,"Neutron Holdings, Inc.",LIME,Nasdaq,Technology,7372,Services-Prepackaged Software,San Francisco,United States,United States,Non-accelerated filer<br>Emerging growth company
 0002028027,Newbury Street II Acquisition Corp,NTWO NTWOU NTWOW,Nasdaq,Technology,3620,Electrical Industrial Apparatus,Boston,United States,Cayman Islands,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
-0001789192,Nexentis Technologies Inc.,NXTS,Nasdaq,Biotech,2834,Pharmaceutical Preparations,New York,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001789192,Nexentis Technologies Inc.,NXTS,Nasdaq,Biotech,2834,Pharmaceutical Preparations,New York,United States,United States,<br>Emerging growth company
 0001661059,"NextCure, Inc.",NXTC,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Baltimore,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001846069,"Nextdoor Holdings, Inc.",NXDR,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",San Francisco,United States,United States,Accelerated filer
 0001852131,Nextpower Inc.,NXT,Nasdaq,Technology,3674,Semiconductors & Related Devices,Fremont,United States,United States,Large accelerated filer
 0001386570,"Niagen Bioscience, Inc.",NAGE,Nasdaq,Biotech,2833,Medicinal Chemicals & Botanical Products,Los Angeles,United States,United States,Large accelerated filer
 0002054696,NIQ Global Intelligence plc,NIQ,NYSE,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Chicago,United States,Ireland,Non-accelerated filer
-0001462223,"Nixxy, Inc.",NIXX,Nasdaq,Technology,7371,Services-Computer Programming Services,New York,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001462223,"Nixxy, Inc.",NIXX,Nasdaq,Technology,7371,Services-Computer Programming Services,New York,United States,United States,<br>Emerging growth company
 0001787400,"Nkarta, Inc.",NKTX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,South San Francisco,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001124796,"NLIGHT, INC.",LASR,Nasdaq,Technology,3674,Semiconductors & Related Devices,Camas,United States,United States,Large accelerated filer
 0001335105,"NOMAD POWER SOLUTIONS, INC.",NMAD,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Boca Raton,United States,United States,Non-accelerated filer<br>Smaller reporting company
@@ -899,7 +898,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0000740664,R F INDUSTRIES LTD,RFIL,Nasdaq,Technology,3678,Electronic Connectors,San Diego,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001810019,"Rackspace Technology, Inc.",RXT,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",San Antonio,United States,United States,Accelerated filer<br>Smaller reporting company
 0001713863,"Rafael Holdings, Inc.",RFL,NYSE,Biotech,2834,Pharmaceutical Preparations,Newark,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001739410,Rallybio Corp,RLYB,Nasdaq,Biotech,2834,Pharmaceutical Preparations,New Haven,United States,United States,<br>Emerging growth company
+0001739410,Rallybio Corp,AVZO RLYB,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Diego,United States,,<br>Emerging growth company
 0000917273,RAMBUS INC,RMBS,Nasdaq,Technology,3674,Semiconductors & Related Devices,San Jose,United States,United States,Large accelerated filer
 0001856725,"Rani Therapeutics Holdings, Inc.",RANI,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Fremont,United States,,<br>Emerging growth company
 0002077709,Rank One Computing Corp,ROC,Nasdaq,Technology,7372,Services-Prepackaged Software,Denver,United States,United States,<br>Emerging growth company
@@ -919,8 +918,8 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0000730272,REPLIGEN CORP,RGEN,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Waltham,United States,United States,Large accelerated filer
 0001737953,"Replimune Group, Inc.",REPL,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Woburn,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0000050471,"ReposiTrak, Inc.",TRAK,NYSE,Technology,7374,Services-Computer Processing & Data Preparation,Murray,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0002118032,Research Alliance Corp III,RACC,Nasdaq,Biotech,2834,Pharmaceutical Preparations,New York,United States,Cayman Islands,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
-0002002988,"Retension Pharmaceuticals, Inc.",RTSN,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Mclean,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0002118032,Research Alliance Corp III,RACC,Nasdaq,Biotech,2834,Pharmaceutical Preparations,New York,United States,Cayman Islands,<br>Emerging growth company
+0002002988,"Retension Pharmaceuticals, Inc.",RTSN,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Mclean,United States,United States,<br>Emerging growth company
 0001810560,"REVELATION BIOSCIENCES, INC.",REVB REVBW,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Diego,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001628171,"Revolution Medicines, Inc.",RVMD RVMDW,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Redwood City,United States,United States,Large accelerated filer
 0001509261,"Rezolute, Inc.",RZLT,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Redwood City,United States,United States,Non-accelerated filer<br>Smaller reporting company
@@ -1000,7 +999,6 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001564408,Snap Inc,SNAP,NYSE,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Santa Monica,United States,United States,Large accelerated filer
 0001766600,SNDL Inc.,SNDL,Nasdaq,Biotech,2833,Medicinal Chemicals & Botanical Products,Edmonton,Canada,Canada,Large accelerated filer
 0001640147,Snowflake Inc.,SNOW,NYSE,Technology,7372,Services-Prepackaged Software,Menlo Park,United States,United States,Large accelerated filer
-0000944075,"SOCKET MOBILE, INC.",SCKT,Nasdaq,Technology,3571,Electronic Computers,Fremont,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001707502,Solid Biosciences Inc.,SLDB,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Charlestown,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001844862,"Solid Power, Inc.",SLDP SLDPW,Nasdaq,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Louisville,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001881551,Solidion Technology Inc.,STI,Nasdaq,Technology,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Dallas,United States,United States,<br>Emerging growth company
@@ -1067,7 +1065,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001650164,"Toast, Inc.",TOST,NYSE,Technology,7374,Services-Computer Processing & Data Preparation,Boston,United States,,Large accelerated filer
 0001430306,Tonix Pharmaceuticals Holding Corp.,TNXP,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Berkeley Heights,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001671933,"Trade Desk, Inc.",TTD,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Ventura,United States,United States,Large accelerated filer
-0001857853,"Traeger, Inc.",COOK,NYSE,Technology,3630,Household Appliances,Salt Lake City,United States,United States,Accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001857853,"Traeger, Inc.",COOK,NYSE,Technology,3630,Household Appliances,Salt Lake City,United States,United States,<br>Emerging growth company
 0001017303,TRANSACT TECHNOLOGIES INC,TACT,Nasdaq,Technology,3577,"Computer Peripheral Equipment, NEC",Hamden,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001829635,"Transcode Therapeutics, Inc.",RNAZ,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Boston,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
 0001438533,"Travere Therapeutics, Inc.",TVTX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Diego,United States,United States,Large accelerated filer
@@ -1077,7 +1075,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001526520,"TripAdvisor, Inc.",TRIP,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Needham,United States,United States,Large accelerated filer
 0001754195,Trulieve Cannabis Corp.,TRLV,NYSE,Biotech,2833,Medicinal Chemicals & Botanical Products,Tallahassee,United States,Canada,Large accelerated filer
 0001849635,Trump Media & Technology Group Corp.,DJT DJTWW,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Sarasota,United States,United States,Large accelerated filer
-0001783328,"TScan Therapeutics, Inc.",TCRX,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Waltham,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001783328,"TScan Therapeutics, Inc.",TCRX,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Waltham,United States,United States,<br>Emerging growth company
 0001116942,TTM TECHNOLOGIES INC,TTMI,Nasdaq,Technology,3672,Printed Circuit Boards,Santa Ana,United States,United States,Large accelerated filer
 0000909494,TUCOWS INC /PA/,TCX,Nasdaq,Technology,7374,Services-Computer Processing & Data Preparation,Toronto,Canada,United States,Accelerated filer
 0001498382,"TuHURA Biosciences, Inc./NV",HURA,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Tampa,United States,United States,Non-accelerated filer<br>Smaller reporting company
@@ -1124,8 +1122,9 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001806837,"Vertex, Inc.",VERX,Nasdaq,Technology,7372,Services-Prepackaged Software,King Of Prussia,United States,United States,Large accelerated filer
 0001674101,Vertiv Holdings Co,VRT,NYSE,Technology,3679,"Electronic Components, NEC",Westerville,United States,United States,Large accelerated filer
 0000863894,VERU INC.,VERU,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Miami,United States,United States,Non-accelerated filer<br>Smaller reporting company
+0002000775,"Vesicor Therapeutics Holdings, Inc.",BKHA BKHAR BKHAU VESI,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Danville,United States,,<br>Emerging growth company
 0001603015,"Via Transportation, Inc.",VIA,NYSE,Technology,7372,Services-Prepackaged Software,New York,United States,United States,Non-accelerated filer<br>Emerging growth company
-0001828791,Viant Technology Inc.,DSP,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Irvine,United States,United States,Accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001828791,Viant Technology Inc.,DSP,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Irvine,United States,United States,<br>Emerging growth company
 0001792044,Viatris Inc,VTRS,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Canonsburg,United States,United States,Large accelerated filer
 0000912093,VIAVI SOLUTIONS INC.,VIAV,Nasdaq,Technology,3674,Semiconductors & Related Devices,Chandler,United States,United States,Large accelerated filer
 0000751978,VICOR CORP,VICR,Nasdaq,Technology,3679,"Electronic Components, NEC",Andover,United States,United States,Large accelerated filer
@@ -1133,7 +1132,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001607678,"Viking Therapeutics, Inc.",VKTX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Diego,United States,United States,Large accelerated filer
 0001706431,"Vir Biotechnology, Inc.",VIR,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",San Francisco,United States,United States,Large accelerated filer
 0001590750,"Viridian Therapeutics, Inc.DE",VRDN,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Waltham,United States,United States,Large accelerated filer
-0001606242,Virtuix Holdings Inc.,VTIX,Nasdaq,Technology,3577,"Computer Peripheral Equipment, NEC",Austin,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001606242,Virtuix Holdings Inc.,VTIX,Nasdaq,Technology,3577,"Computer Peripheral Equipment, NEC",Austin,United States,United States,<br>Emerging growth company
 0000103730,VISHAY INTERTECHNOLOGY INC,VSH,NYSE,Technology,3670,Electronic Components & Accessories,Malvern,United States,United States,Large accelerated filer
 0001487952,"Vishay Precision Group, Inc.",VPG,NYSE,Technology,3670,Electronic Components & Accessories,Malvern,United States,United States,Accelerated filer
 0002038439,"VisionWave Holdings, Inc.",VWAV VWAVW,Nasdaq,Technology,7372,Services-Prepackaged Software,West Hollywood,United States,United States,<br>Emerging growth company
@@ -1146,7 +1145,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001640266,"Voyager Therapeutics, Inc.",VYGR,Nasdaq,Biotech,2836,"Biological Products, (No Diagnostic Substances)",Lexington,United States,United States,Accelerated filer<br>Smaller reporting company
 0001641489,vTv Therapeutics Inc.,VTVT,Nasdaq,Biotech,2834,Pharmaceutical Preparations,High Point,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001463972,Vuzix Corp,VUZI,Nasdaq,Technology,3663,Radio & Tv Broadcasting & Communications Equipment,West Henrietta,United States,United States,Non-accelerated filer<br>Smaller reporting company
-0001427570,"Vyome Holdings, Inc",HIND,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Clemente,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001427570,"Vyome Holdings, Inc",HIND,Nasdaq,Biotech,2834,Pharmaceutical Preparations,San Clemente,United States,United States,<br>Emerging growth company
 0001631574,"Wave Life Sciences, Inc.",WVE,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Cambridge,United States,United States,Large accelerated filer
 0001990354,Waystar Holding Corp.,WAY,Nasdaq,Technology,7373,Services-Computer Integrated Systems Design,Lehi,United States,United States,Large accelerated filer
 0001785530,"Werewolf Therapeutics, Inc.",HOWL,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Waltham,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
@@ -1168,6 +1167,7 @@ cik,name,tickers,exchange,sector,sic,industry,hq_city,hq_country,incorporation_c
 0001867096,"Xeris Biopharma Holdings, Inc.",XERS,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Chicago,United States,,Large accelerated filer
 0001770450,Xerox Holdings Corp,XRX XRXDW,Nasdaq,Technology,3577,"Computer Peripheral Equipment, NEC",Norwalk,United States,United States,Large accelerated filer
 0001840233,"Xilio Therapeutics, Inc.",XLO,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Waltham,United States,United States,Non-accelerated filer<br>Smaller reporting company<br>Emerging growth company
+0001473334,XMax Inc.,XMAX,Nasdaq,Technology,7370,"Services-Computer Programming, Data Processing, Etc.",Commerce,United States,United States,Non-accelerated filer<br>Smaller reporting company
 0001729214,XORTX Therapeutics Inc.,XRTX,Nasdaq,Biotech,2834,Pharmaceutical Preparations,Vancouver,Canada,Canada,Non-accelerated filer<br>Emerging growth company
 0001788999,Xperi Inc.,XPER,NYSE,Technology,7372,Services-Prepackaged Software,San Jose,United States,United States,Accelerated filer<br>Emerging growth company
 0001529113,"XTI Aerospace, Inc.",XTIA,Nasdaq,Technology,7371,Services-Computer Programming Services,Las Colinas,United States,United States,Non-accelerated filer<br>Smaller reporting company
